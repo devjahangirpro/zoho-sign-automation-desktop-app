@@ -6,7 +6,7 @@ A high-performance, multi-threaded desktop application built with **Python** and
 
 ## 📸 Application Preview
 
-![Dashboard View](assets/dashboard.png)
+![Dashboard View](dashboard.png)
 
 ---
 
